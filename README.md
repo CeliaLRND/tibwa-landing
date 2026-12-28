@@ -5,6 +5,7 @@ Site statique de l'app TIBWA, prévu pour GitHub Pages sur https://tibwa.app. Au
 - `index.html` : la page
 - `assets/style.css` : le design de l'app (couleurs de `tibwa-expo/src/theme.ts`, police Readex Pro)
 - `assets/main.js` : le lecteur jouable dans le téléphone, trois rythmes de l'app
+- `confidentialite.html` : politique de confidentialité, liée depuis la fiche App Store
 - `404.html`, `robots.txt`, `sitemap.xml`, `CNAME`
 
 Prévisualiser : `python3 -m http.server 4173`, puis http://localhost:4173.
